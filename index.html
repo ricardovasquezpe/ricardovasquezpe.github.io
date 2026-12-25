@@ -119,7 +119,7 @@
                 <div class="projects-grid">
                     <article class="project">
                         <div class="project-image"><img src="assets/photos/midoc-minka.jpeg" alt="Entrance to a MiDoc telemedicine booth" width="1005" height="475" decoding="async"><span>MiDoc - Telemedicine Booths</span></div>
-                        <div class="project-info"><span class="eyebrow">SELECTED PROJECT / 01</span>
+                        <div class="project-info">
                             <h3>MiDoc — Digital Healthcare</h3>
                             <p>Led the development of a telemedicine platform serving over 10,000 patients. Integrated digital otoscopes, dermatoscopes, and stethoscopes for remote examinations and coordinated the secure exchange of electronic health records with SANNA using HL7 FHIR.</p>
                             <div class="tags"><span>Telemedicine</span><span>WebRTC</span></div>
@@ -129,12 +129,40 @@
                     </article>
                     <article class="project">
                         <div class="project-image project-app-image"><img src="assets/photos/pagao-app.png" alt="Pagao app showing bill statuses and a payment reminder" width="1474" height="1254" decoding="async"><span>PAGAO APP</span></div>
-                        <div class="project-info"><span class="eyebrow">SELECTED PROJECT / 02</span>
+                        <div class="project-info">
                             <h3>Pagao — Conversational AI Payments</h3>
                             <p>Architected a multi-agent AI platform for managing and paying bills through WhatsApp, serving over 1,000 users. Combined RAG and function calling with security guardrails, observability, and continuous evaluation using Ragas and DeepEval.</p>
                             <div class="tags"><span>Multi-agent AI</span><span>RAG</span></div>
                             <p class="edit-note">Technical lead · May 2025 – present. pagao.com.pe
                             </p>
+                        </div>
+                    </article>
+                    <article class="project">
+                        <div class="project-image project-ultrasound">
+                            <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+                                <filter id="echo-intensity" color-interpolation-filters="sRGB">
+                                    <feColorMatrix type="saturate" values="0"/>
+                                    <feComponentTransfer>
+                                        <feFuncR type="table" tableValues="0.02 0.08 0.21 0.43 0.66 0.87 0.98 1 1"/>
+                                        <feFuncG type="table" tableValues="0.04 0.07 0.12 0.15 0.20 0.32 0.53 0.78 0.98"/>
+                                        <feFuncB type="table" tableValues="0.08 0.21 0.42 0.51 0.48 0.39 0.31 0.42 0.78"/>
+                                    </feComponentTransfer>
+                                </filter>
+                            </svg>
+                            <figure>
+                                <img src="assets/photos/kidney-ultrasound.png" alt="Kidney ultrasound" width="1466" height="1424" decoding="async">
+                                <figcaption>Original</figcaption>
+                            </figure>
+                            <figure>
+                                <img class="heatmap" src="assets/photos/kidney-ultrasound.png" alt="The same scan with brighter echoes mapped to warmer colors" width="1466" height="1424" decoding="async">
+                                <figcaption>Intensity map</figcaption>
+                            </figure>
+                        </div>
+                        <div class="project-info">
+                            <h3>Kidney CNN</h3>
+                            <p>Collaborated with a nephrologist to apply theoretical criteria during the initial review and validation of kidney ultrasound images. Developed a convolutional neural network in Python to classify the images by the presence or absence of kidney stones.</p>
+                            <div class="tags"><span>CNN</span><span>Python</span></div>
+                            <p class="edit-note">Machine Learning Developer · 2026 – present · <a href="https://github.com/ricardovasquezpe/kidney_cnn">GitHub</a></p>
                         </div>
                     </article>
                 </div>

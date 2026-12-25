@@ -77,3 +77,60 @@
 .arrow-up {
     transform: rotate(-90deg);
 }
+
+.project-image.project-ultrasound {
+    display: flex;
+    background: #050a14;
+    aspect-ratio: 1.8;
+}
+
+.project-ultrasound figure {
+    margin: 0;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-ultrasound img {
+    flex: 1;
+    min-height: 0;
+    aspect-ratio: auto;
+}
+
+.project-ultrasound .heatmap {
+    filter: url(#echo-intensity);
+}
+
+.project-ultrasound figcaption {
+    color: #eef2fc;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 9px;
+    letter-spacing: 1px;
+    padding: 4px 0;
+}
+
+.project .edit-note a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (min-width: 960px) {
+    #projects .projects-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    #projects .project,
+    #projects .project-info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #projects .project-info {
+        flex: 1;
+    }
+
+    #projects .tags {
+        margin-top: auto;
+    }
+}
