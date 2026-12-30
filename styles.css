@@ -30,7 +30,20 @@
 /* Real photographs keep their full composition in the gallery. */
 .gallery-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:var(--soft)}
 .experience-photo{display:block;width:100%;height:auto;background:var(--soft)}
-.project-app-image img{object-fit:contain;background:#fff}
+.project-image.project-app-image {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: minmax(0, 1fr);
+    background: #fff;
+}
+
+.project-app-image img {
+    object-fit: contain;
+}
+
+.project-app-image img:last-of-type {
+    object-position: left center;
+}
 
 .carousel-controls{justify-content:flex-end}
 
